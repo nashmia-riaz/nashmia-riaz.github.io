@@ -140,14 +140,26 @@ h5{
   }
 
   .about-picture{
-    background-image: url('/images/me_illustrtaion_shadow.png');
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: contain;
-    
-    #illustration{
-        animation: float 3s ease-in-out infinite;
+    height: 80vh;
+    padding: 0;
 
+    .picture{
+      background-image: url('/images/me_illustrtaion_shadow.png');
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+
+      height: 100%;
+    }
+    .picture-container{     
+      height: 100%;
+      width: 100%; 
+      background-image: url('/images/me_illustration.png');
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+    
+      animation: float 3s ease-in-out infinite;
     }
   }
   
@@ -664,12 +676,6 @@ form>div:nth-child(4){ animation-delay: 1.00s; }
     .child-center{
       margin-top: 20px;
       width: 65%;
-    }
-    .picture img{
-      width: 150px;
-      margin-left: 10px;
-      margin-top: 10px;
-      box-shadow: 5px 5px 5px rgba(0,0,0,0.5);
     }
 
 }
