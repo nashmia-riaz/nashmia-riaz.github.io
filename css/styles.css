@@ -1,26 +1,18 @@
 /*font-family: 'Open Sans', sans-serif;
 font-family: 'Open Sans Condensed', sans-serif;
-#1a1a1d
-#4e4e50
-#6f2232
-#950740
-#c3073f*/
-
+*/
+:root {
+  --accent-color: #5087ff;
+}
 *{
   box-sizing: border-box;
 }
 
-a:hover{
-  color:transparent;
-}
 
 a:focus{
   border: 0px solid transparent!important;
   text-decoration: none!important;
   outline: none;
-}
-#about-me{
-  color: #8494b5;
 }
 #link-icons{
   margin-top: -1.2em!important;
@@ -36,29 +28,29 @@ a:focus{
     background: url(../images/Preloader.gif) center no-repeat #1f2030;
 }
 body{
-  border: #cc1646 8px solid;
-  background-color: #1f2030;
+  
+  border: var(--accent-color) 8px solid;
+   background: linear-gradient(to bottom, #E9F6FF, #9CDBE8);
+  background-image: 
+    linear-gradient(to right, rgba(59, 130, 246, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.1) 1px, transparent 1px);
+  background-size: 30px 30px;
   font-family:'Monsterrat', sans-serif;
-  color: #babfde;
 }
 html,body {
   overflow-x: hidden;
 }
 h1{
-  background-image: linear-gradient(to left,#950740, #c3073f);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
   font-family: 'Montserrat', sans-serif;
   font-weight:900;
-  font-style: italic;
   font-size: 3em;
   margin-top:0;
   display: block;
 }
 h3{
-  font-weight: 300;
-  font-family: 'Open Sans', sans-serif;
-  font-size: 1.2em;
+  font-weight: 500;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2em;
   /* letter-spacing: 2px; */
 }
 
@@ -87,22 +79,22 @@ h5{
 }
 .navbar-nav>li>a{
   font-family: 'Montserrat', sans-serif;
-  color: #54586e;
+  color: #9097ba;
   font-size: 1.5em;
   margin-left:0.5em;
   transition: 0.5s;
 }
 .navbar-nav>li>a:hover, .navbar-nav>li>a:focus{
   background-color: transparent!important;
-  color:#6f2232;
+  color:#223e6f;
 }
 .navbar-nav>.active>a, .navbar-nav>.active>a:focus{
-  color: #c3073f;
+  color: var(--accent-color);
   background-color: transparent!important;
 }
 
 .navbar-brand, .navbar-brand:focus{
-  color:#c3073f;
+  color:var(--accent-color);
   font-family: 'Open Sans Bold', sans-serif;
   font-size: 1.5em;
   font-weight: bold;
@@ -113,8 +105,9 @@ h5{
     color:#c3073f!important;
 }
 .navbar .navbar-toggle .icon-bar {
-    background-color: #c3073f;
+    background-color: var(--accent-color);
 }
+
 /* @media (min-width: 768px) and (max-width: 991px) {
     .navbar-collapse.collapse {
         display: none !important;
@@ -129,7 +122,41 @@ h5{
         float:none;
     }
 } */
+.row-vcenter {
+  display: flex;
+  align-items: center;
+}
+.about{
+  text-align: left; 
+  h3{
+    margin-top: 0;
+  }
 
+  #about-me{
+    margin-top: 20px;
+  }
+  .about-details{
+    margin: 0 auto;
+  }
+
+  .about-picture{
+    background-image: url('/images/me_illustrtaion_shadow.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    
+    #illustration{
+        animation: float 3s ease-in-out infinite;
+
+    }
+  }
+  
+  .container{
+    .row{
+      width: 75%;
+    }
+  }
+}
 .parent-center {
   position: relative;
   height: 100vh;
@@ -155,26 +182,11 @@ h5{
 
 }
 
-.picture-outline{
-  border: 8px solid transparent;
-  border-image: linear-gradient(to left, #950740 0%, #c3073f 100%);
-  border-image-slice: 10;
-  border-width: 8px;
-
-  width: 200px;
-  height: 200px;
-  margin-top: -20px;
-  opacity: 0;
-  animation: 1s fadeIn;
-  animation-fill-mode: forwards;
-}
-
 .picture img{
-  width: 200px;
+  width: 100%;
   margin-left: 20px;
   margin-top: 20px;
-  box-shadow: 5px 5px 5px rgba(0,0,0,0.5);
-
+  z-index: 1000;
   /* animation: 0.75s fadeInLeft; */
 }
 .name{
@@ -185,20 +197,13 @@ h5{
 .icon-holder a{
   display: inline;
   margin-right: 10px;
-
+  font-size: 1.5em;
 }
 .icon-holder i{
-  width: 30px;
-  height: 30px;
-  padding: 5px;
-  border: 2px solid #c3073f;
-  display: inline-block;
   margin-top: 35px;
   transition: 0.5s;
 }
 .icon-holder:hover i{
-  background-color: #c3073f;
-  color: #1a1a1d;
 }
 .download-buttons{
   display: inline-block;
@@ -351,9 +356,7 @@ div.download:hover > a{
   transition: 0.5s ;
   -webkit-transition: 0.5s;
 }
-.fa{
-  color: #c3073f;
-}
+
 .fa.projectsIcon{
   font-size: 2em;
   margin-right: 20px;
@@ -482,7 +485,6 @@ textarea{
 }
 .send-button{
   padding: 5px;
-  border: none;
   background-color: transparent;
   border: 1px solid #c3073f;
   transition: 0.5s;
@@ -662,11 +664,6 @@ form>div:nth-child(4){ animation-delay: 1.00s; }
     .child-center{
       margin-top: 20px;
       width: 65%;
-    }
-    .picture-outline{
-      width: 150px;
-      height: 150px;
-      margin-top: -10px;
     }
     .picture img{
       width: 150px;

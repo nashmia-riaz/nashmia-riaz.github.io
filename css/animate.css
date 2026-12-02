@@ -7,7 +7,14 @@
  *
  * Copyright (c) 2018 Daniel Eden
  */
-
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
 @-webkit-keyframes bounce {
   from,
   20%,
