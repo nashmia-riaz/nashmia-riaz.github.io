@@ -1,27 +1,21 @@
 
 <div class="experience"  ng-controller="experienceController" ng-init="load()">
  <div class="container">
-   <div class="row child-center">
-     <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
-      <h2 class="educationHeading">EDUCATION</h2>
-      <ul class="education-ul fa-ul">
-        <li ng-repeat="x in educations">
-          <span class="fa-li" ><i class="fa fa-graduation-cap"></i></span>
-          <h3>{{x.institute}}</h3>
-          <p class="date">{{x.date}}</p>
-          <p class="details">{{x.details}}</p>
-        </li>
-      </ul>
-     </div>
-     <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+   <div class="row child-center">    
+     <div class="experience-col col-lg-12 col-md-12 col-sm-12 col-xs-12">
        <h2 class="experienceHeading">EXPERIENCE</h2>
-       <ul class="experience-ul fa-ul">
-         <li ng-repeat="x in experiences"><span class="fa-li"><i class="fa fa-handshake-o"></i></span>
-           <h3>{{x.organisation}}</h3>
-           <p class="date">{{x.date}}</p>
-           <p class="details">{{x.details}}</p>
-         </li>
-       </ul>
+       <div class="experience-ul-container">
+       <ul class="experience-ul fa-ul">       
+         <li ng-repeat="x in experiences">
+          <div onclick="viewExperienceDetails()" class="fa-li experience-point">
+            <i class ="fa"ng-class="x.type === 'Study' ? 'fa-graduation-cap' : 'fa-handshake-o'"></i>
+          </div>
+          <div class="experience-short-detail"> 
+            <p class="date">{{x.date}}</p>
+            <h4>{{x.role}}</h4>
+          </div>
+          </li>
+       </ul></div>
      </div>
    </div>
  </div>

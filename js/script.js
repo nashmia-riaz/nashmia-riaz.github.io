@@ -47,7 +47,7 @@
   });
 
   function defaultController($scope) {
-    $scope.navLinks=[{link:"About",isActive:false}, {link:"Projects",isActive:false}, {link:"Experience",isActive:false}, {link:"Contact",isActive:false}];
+    $scope.navLinks=[{link:"About",isActive:false}, {link:"Experience",isActive:false},{link:"Projects",isActive:false},  {link:"Contact",isActive:false}];
     $scope.previousLink=-1;
 
     $scope.ClickNavbarLink = function(linkIndex){
